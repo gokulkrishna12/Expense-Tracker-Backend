@@ -1,0 +1,168 @@
+# 💰 Expense Tracker Backend
+
+A secure and scalable **Expense Tracker Backend** built using **Spring Boot**, **Spring Security**, **JWT Authentication**, and **MySQL**. This REST API allows users to securely register, login, and manage their daily expenses.
+
+---
+
+## 🚀 Features
+
+- 🔐 JWT Authentication
+- 👤 User Registration & Login
+- 💰 Add Expense
+- ✏️ Update Expense
+- 🗑️ Delete Expense
+- 📋 View All Expenses
+- 🔒 Spring Security
+- 🛡️ Password Encryption (BCrypt)
+- 🗄️ MySQL Database
+- 🌐 RESTful API
+- ⚡ Clean Architecture
+
+---
+
+## 🛠️ Tech Stack
+
+- Java 17
+- Spring Boot 3.x
+- Spring Security
+- Spring Data JPA
+- JWT
+- MySQL
+- Maven
+- Lombok
+
+---
+
+## 📁 Project Structure
+
+```
+src
+├── config
+├── controller
+├── dto
+├── entity
+├── repository
+├── security
+├── service
+└── ExpenseTrackerApplication.java
+```
+
+---
+
+## 🔑 Authentication APIs
+
+### Register
+
+```
+POST /api/auth/register
+```
+
+### Login
+
+```
+POST /api/auth/login
+```
+
+Returns JWT Token after successful login.
+
+---
+
+## 💸 Expense APIs
+
+### Get All Expenses
+
+```
+GET /api/expenses
+```
+
+### Add Expense
+
+```
+POST /api/expenses
+```
+
+### Update Expense
+
+```
+PUT /api/expenses/{id}
+```
+
+### Delete Expense
+
+```
+DELETE /api/expenses/{id}
+```
+
+---
+
+## 🔒 Authorization
+
+All Expense APIs require JWT Token.
+
+Example Header
+
+```
+Authorization: Bearer YOUR_JWT_TOKEN
+```
+
+---
+
+## 🗄️ Database
+
+MySQL
+
+Tables
+
+- Users
+- Expenses
+
+---
+
+## ▶️ Run Project
+
+Clone Repository
+
+```bash
+git clone https://github.com/yourusername/expense-tracker-backend.git
+```
+
+Go to project
+
+```bash
+cd expense-tracker-backend
+```
+
+Run
+
+```bash
+mvn spring-boot:run
+```
+
+---
+
+## 👨‍💻 Developer
+
+**Gokul Krishna**
+
+Backend Developer
+
+Java | Spring Boot | MySQL | JWT | REST API
+
+---
+
+## ⭐ Future Improvements
+
+- Dashboard Analytics
+- Monthly Reports
+- CSV Export
+- Category Charts
+- Docker Support
+- AWS Deployment
+
+---
+
+## 📜 License
+
+This project is developed for learning and portfolio purposes.
+
+© 2026 Gokul Krishna
