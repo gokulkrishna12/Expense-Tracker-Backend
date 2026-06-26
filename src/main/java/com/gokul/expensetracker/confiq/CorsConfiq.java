@@ -17,12 +17,9 @@ public class CorsConfiq {
 
         CorsConfiguration config = new CorsConfiguration();
 
-        config.setAllowedOrigins(Arrays.asList(
-                "http://localhost:5173",
-                "http://localhost:3000",
-                "https://expense-tracker-frontend-vert-omega.vercel.app",
-                "https://expense-tracker-fron-git-9beba8-gokulkrishnas-projects-71224b20.vercel.app"
-        ));
+        // allow ALL origins temporarily to confirm CORS fix works
+        // you can restrict later once login is confirmed working
+        config.setAllowedOriginPatterns(List.of("*"));
 
         config.setAllowedMethods(Arrays.asList(
                 "GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"
